@@ -121,6 +121,7 @@ MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Vivaminima.
 ## More from Vivaminima
 
 - **Handoff Check Pro ($19)**, the paid edition of this tool, one-time payment on Gumroad: https://vivastory4.gumroad.com/l/handoff-check-pro
+- **Pro - Everything ($49)**: all 16 Pro tools in one bundle, one payment: https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle
 
   <a href="https://vivastory4.gumroad.com/l/handoff-check-pro"><img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/handoff-check.png" width="480" alt="Handoff Check Pro"></a>
 
