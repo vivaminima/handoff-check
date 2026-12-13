@@ -2,6 +2,8 @@
 
 *Part of the [Vivaminima tools](https://github.com/vivaminima) for Claude Code users.*
 
+**Want more?** [Handoff Check Pro](https://vivastory4.gumroad.com/l/handoff-check-pro?utm_source=github-readme&utm_campaign=handoff-check) is the paid edition, $19 one-time. Or get [all 16 Pro tools for $49](https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle), one payment.
+
 <img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/run/handoff-check.png" width="760" alt="handoff-check: real output of the free version on a made-up sample">
 
 **Install in Claude Code:** `/plugin install handoff-check --marketplace vivaminima/vivaminima`
@@ -120,10 +122,10 @@ MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Vivaminima.
 
 ## More from Vivaminima
 
-- **Handoff Check Pro ($19)**, the paid edition of this tool, one-time payment on Gumroad: https://vivastory4.gumroad.com/l/handoff-check-pro
+- **Handoff Check Pro ($19)**, the paid edition of this tool, one-time payment on Gumroad: https://vivastory4.gumroad.com/l/handoff-check-pro?utm_source=github-readme&utm_campaign=handoff-check
 - **Pro - Everything ($49)**: all 16 Pro tools in one bundle, one payment: https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle
 
-  <a href="https://vivastory4.gumroad.com/l/handoff-check-pro"><img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/handoff-check.png" width="480" alt="Handoff Check Pro"></a>
+  <a href="https://vivastory4.gumroad.com/l/handoff-check-pro?utm_source=github-readme&utm_campaign=handoff-check"><img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/handoff-check.png" width="480" alt="Handoff Check Pro"></a>
 
 - **Token Audit Kit ($19)** — see how many tokens your CLAUDE.md and its @imports cost before your first prompt, and a step-by-step guide to split it. Free script: https://github.com/vivaminima/context-file-audit · Paid kit (store): https://vivastory4.gumroad.com
 - Free tools: [skill-audit-kit](https://github.com/vivaminima/skill-audit-kit) · [secret-map](https://github.com/vivaminima/secret-map) · [inbox-ledger](https://github.com/vivaminima/inbox-ledger) · [release-gate](https://github.com/vivaminima/release-gate) · [skill-install-gate](https://github.com/vivaminima/skill-install-gate) · [console-safe](https://github.com/vivaminima/console-safe) · [checklist-stop](https://github.com/vivaminima/checklist-stop) · [handoff-check](https://github.com/vivaminima/handoff-check) · [llm-budget-router-lite](https://github.com/vivaminima/llm-budget-router-lite) · [go-no-go-verdict-skill](https://github.com/vivaminima/go-no-go-verdict-skill) · [ai-company-starter-kit](https://github.com/vivaminima/ai-company-starter-kit) · [beginner-readme-section](https://github.com/vivaminima/beginner-readme-section)
